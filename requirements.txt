@@ -1,0 +1,11 @@
+Django==4.2
+djangorestframework
+djangorestframework-simplejwt
+django-allauth
+django-cors-headers
+Pillow
+reportlab
+matplotlib
+pdfminer.six
+python-docx
+PyPDF2
